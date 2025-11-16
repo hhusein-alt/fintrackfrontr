@@ -1,0 +1,12 @@
+﻿# Frontend ignore
+node_modules/
+.env
+.env.*
+*.env
+.vscode/
+.idea/
+dist/
+build/
+.DS_Store
+*.log
+.vercel/
